@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# Data and Results
+data/*.pcap
+data/*.cap
+results/*.csv
+results/*.txt
+!data/.gitkeep
+!results/.gitkeep
+!screenshots/.gitkeep
